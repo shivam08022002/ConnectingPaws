@@ -1,0 +1,6 @@
+module Pods_PawConnect {
+  umbrella header "Pods-PawConnect-umbrella.h"
+
+  export *
+  module * { export * }
+}
